@@ -31,7 +31,7 @@
     <PackageVersion Include="Microsoft.AspNetCore.SignalR.Client" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
     <PackageVersion Include="Asp.Versioning.Http" Version="10.2.3" />
-    <PackageVersion Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+    <PackageVersion Include="Swashbuckle.AspNetCore" Version="11.0.1" />
     <!-- Aspire 17.0.2 targets .NET 10 and is NuGet-compatible with net11.0; keep the Aspire package family aligned. -->
     <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.2" />
@@ -63,13 +63,13 @@
     <PackageVersion Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="11.0.1" />
     <PackageVersion Include="StackExchange.Redis" Version="3.6.0" />
     <!-- Messaging / scheduling -->
-    <PackageVersion Include="Fluid.Core" Version="2.41.2" />
+    <PackageVersion Include="Fluid.Core" Version="3.0.1" />
     <PackageVersion Include="MailKit" Version="5.2.0" />
     <PackageVersion Include="AWSSDK.SimpleEmailV2" Version="4.1.101.1" />
     <PackageVersion Include="WolverineEx" Version="7.4.3" />
     <PackageVersion Include="WolverineFx.RabbitMQ" Version="7.4.3" />
     <PackageVersion Include="WolverineFx.RuntimeCompilation" Version="7.4.3" />
-    <!-- Aligns the Roslyn family pulled in transitively by JasperFx.RuntimeCompiler / EF Design (NU1608/NU1107). -->
+    <!-- Aligns the Roslyn family pulled in transitively by JasperFx.RuntimeCompilation / EF Design (NU1608/NU1107). -->
     <PackageVersion Include="Microsoft.CodeAnalysis.Common" Version="5.9.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.9.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.9.0" />
@@ -85,8 +85,6 @@
     <PackageVersion Include="Microsoft.Extensions.ServiceDiscovery" Version="11.1.0" />
     <PackageVersion Include="Microsoft.Extensions.Localization" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
     <PackageVersion Include="Serilog.AspNetCore" Version="11.0.1" />
     <PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.1" />
     <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
@@ -108,7 +106,7 @@
     <!-- Wave B (BB-021 completion): GCS adapter pin, latest stable verified on NuGet.org at slice time (restore-proven in a scratch project before pinning); gated fake-gcs-server integration test proves runtime behavior. -->
     <PackageVersion Include="Google.Cloud.Storage.V1" Version="5.1.0" />
     <!-- Wave C2 (BB-030): OpenXML SDK DOCX/XLSX generation adapter. MIT (Microsoft); latest stable 3.5.1 verified on NuGet.org + scratch restore against net11.0 at slice time. QuestPDF evaluated and rejected/deferred: source-available commercial dual license, not MIT/OSI — see docs/architecture-decisions/0005-pdf-adapter-license.md. No PDF pin ships. -->
-    <PackageVersion Include="DocumentFormat.OpenXml" Version="3.5.1" />
+    <PackageVersion Include="DocumentFormat.OpenXml" Version="3.5.5" />
     <PackageVersion Include="OpenSearch.Client" Version="2.4.0" />
     <!-- Wave D (BB-040): gRPC client adapter (external service-to-service only). Latest stable verified on NuGet.org at slice time (S1 spike: scratch net11.0 restore+run succeeded; 2.85.0 ships net10.0 libs, nearest-compatible on net11.0). Grpc.Net.Client is the BB-040 direct reference (channels, CallInvoker); Grpc.AspNetCore is referenced ONLY by tests/02_Integration (test server), never by BB-040 production code. -->
     <PackageVersion Include="Grpc.Net.Client" Version="2.85.0" />
@@ -119,7 +117,7 @@
          latest stable on NuGet.org at slice time (flat-container listing ends 4.1.2; 4.0.0-rc line superseded),
          restore-proven against net11.0 by the BB-004.MessagePack project build in-batch; Microsoft-family
          transitives stay on the 11.0.1 servicing baseline above via central transitive pinning. -->
-    <PackageVersion Include="MessagePack" Version="4.1.2" />
+    <PackageVersion Include="MessagePack" Version="4.3.1" />
     <PackageVersion Include="Riok.Mapperly" Version="4.3.1" />
     <!-- Testing -->
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
@@ -129,7 +127,7 @@
     <PackageVersion Include="NSubstitute" Version="6.2.0" />
     <PackageVersion Include="Shouldly" Version="4.3.0" />
     <PackageVersion Include="Bogus" Version="35.6.5" />
-    <PackageVersion Include="coverlet.collector" Version="10.1.1" />
+    <PackageVersion Include="coverlet.collector" Version="13.1.2" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
     <PackageVersion Include="Testcontainers" Version="4.17.0" />
@@ -138,8 +136,8 @@
     <PackageVersion Include="Testcontainers.RabbitMq" Version="4.17.0" />
     <PackageVersion Include="Respawn" Version="7.0.0" />
     <PackageVersion Include="xunit.v3.extensibility.core" Version="4.0.4" />
-    <PackageVersion Include="NetArchTest.Rules" Version="1.3.2" />
+    <PackageVersion Include="NetArchTest.Rules" Version="10.1.11" />
     <!-- Performance / benchmarking -->
-    <PackageVersion Include="BenchmarkDotNet" Version="0.14.0" />
+    <PackageVersion Include="BenchmarkDotNet" Version="4.17.0" />
   </ItemGroup>
 </Project>
