@@ -1,10 +1,7 @@
 <Project>
-  <!--
-    Keep portable PDBs in Release outputs so production exceptions can be symbolicated
-    and source-line diagnostics remain available. Do not disable stack traces or symbols.
-  -->
-  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
-    <DebugSymbols>true</DebugSymbols>
-    <DebugType>portable</DebugType>
+  <!-- TFM-conditional: only applies to net11.0 projects -->
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net11.0'">
+    <IsTrimmable>true</IsTrimmable>
+    <EnableAot>true</EnableAot>
   </PropertyGroup>
 </Project>

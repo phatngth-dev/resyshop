@@ -1,18 +1,19 @@
 <Project>
   <PropertyGroup>
-    <!-- Shared application baseline. Individual projects can override this when needed. -->
+    <!-- Shared build baseline for all projects in the repository. -->
     <TargetFramework>net11.0</TargetFramework>
 
-    <!-- Language and compiler defaults are tied to the target framework / SDK. -->
+    <!-- Language and compiler defaults tied to the target framework / SDK. -->
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
 
     <!-- Reproducible and strict builds. Resolve warnings instead of suppressing them globally. -->
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <Deterministic>true</Deterministic>
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
 
-    <!-- Current .NET analyzers, without enabling every opinionated rule by default. -->
+    <!-- .NET analyzers -->
     <EnableNETAnalyzers>true</EnableNETAnalyzers>
     <AnalysisLevel>latest-recommended</AnalysisLevel>
     <AnalysisMode>Recommended</AnalysisMode>
