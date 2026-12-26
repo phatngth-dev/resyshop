@@ -1,0 +1,10 @@
+<Project>
+  <!--
+    Keep portable PDBs in Release outputs so production exceptions can be symbolicated
+    and source-line diagnostics remain available. Do not disable stack traces or symbols.
+  -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+</Project>

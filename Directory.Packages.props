@@ -1,0 +1,145 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <!-- Enable only for deliberate, reviewed transitive dependency/security pins. -->
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+  <ItemGroup>
+    <!--
+      .NET 11 servicing baseline (latest verified .NET 11 patch on 2026-12-24):
+      Microsoft.AspNetCore.OpenApi,
+      Microsoft.AspNetCore.Authentication.JwtBearer,
+      Microsoft.AspNetCore.Identity.EntityFrameworkCore,
+      Microsoft.AspNetCore.Mvc.Testing,
+      Microsoft.EntityFrameworkCore,
+      Microsoft.EntityFrameworkCore.Relational,
+      Microsoft.EntityFrameworkCore.Design,
+      Microsoft.EntityFrameworkCore.Sqlite,
+      Microsoft.Extensions.Http.
+      Keep these Microsoft packages on the same servicing patch to awoid EF / ASP.NET dependency conflicts.
+    -->
+    <!-- ASP.NET Core / hosts -->
+    <PackageVersion Include="Aspire.Hosting.Seq" Version="17.0.2" />
+    <PackageVersion Include="CommunityToolkit.Aspire.Hosting.MailPit" Version="17.0.1-beta.1239" />
+    <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.1" />
+    <!-- S4: Integration.Tests Hosting middleware/tenancy-filter tests use TestServer (Microsoft.AspNetCore.TestHost); aligned to the 11.0.1 AspNetCore servicing baseline above. -->
+    <PackageVersion Include="Microsoft.AspNetCore.TestHost" Version="11.0.1" />
+    <!-- Wave C1 (BB-031): SignalR.Client drives the gated hub roundtrip integration test (TestServer + LongPolling). Justification: no in-framework client exists; aligned to the 11.0.1 AspNetCore servicing baseline above. Used only by tests/02_Integration. -->
+    <PackageVersion Include="Microsoft.AspNetCore.SignalR.Client" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
+    <PackageVersion Include="Asp.Versioning.Http" Version="10.2.3" />
+    <PackageVersion Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+    <!-- Aspire 17.0.2 targets .NET 10 and is NuGet-compatible with net11.0; keep the Aspire package family aligned. -->
+    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Redis" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.RabbitMQ" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.JavaScript" Version="17.0.2" />
+    <PackageVersion Include="Yarp.ReverseProxy" Version="2.3.0" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
+    <!-- Validation / domain / query semantics -->
+    <PackageVersion Include="FluentValidation" Version="12.2.0" />
+    <PackageVersion Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
+    <PackageVersion Include="Stateless" Version="5.21.0" />
+    <!-- Persistence -->
+    <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.1" />
+    <!-- Npgsql 11.0.0 is the EF Core 11-compatible provider / driver line. -->
+    <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.0.0" />
+    <PackageVersion Include="Npgsql" Version="11.0.0" />
+    <PackageVersion Include="Dapper" Version="2.1.100" />
+    <!-- Transitive security pins for third-party dependencies. -->
+    <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
+    <!-- Caching -->
+    <PackageVersion Include="Microsoft.Extensions.Caching.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="11.0.1" />
+    <PackageVersion Include="StackExchange.Redis" Version="3.6.0" />
+    <!-- Messaging / scheduling -->
+    <PackageVersion Include="Fluid.Core" Version="2.41.2" />
+    <PackageVersion Include="MailKit" Version="5.2.0" />
+    <PackageVersion Include="AWSSDK.SimpleEmailV2" Version="4.1.101.1" />
+    <PackageVersion Include="WolverineEx" Version="7.4.3" />
+    <PackageVersion Include="WolverineFx.RabbitMQ" Version="7.4.3" />
+    <PackageVersion Include="WolverineFx.RuntimeCompilation" Version="7.4.3" />
+    <!-- Aligns the Roslyn family pulled in transitively by JasperFx.RuntimeCompiler / EF Design (NU1608/NU1107). -->
+    <PackageVersion Include="Microsoft.CodeAnalysis.Common" Version="5.9.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.9.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.9.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="5.9.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.9.0" />
+    <PackageVersion Include="Hangfire.AspNetCore" Version="1.8.25" />
+    <PackageVersion Include="Hangfire.PostgreSql" Version="1.21.1" />
+    <!-- Resilience / localization / logging -->
+    <PackageVersion Include="Microsoft.Extensions.Resilience" Version="11.1.0" />
+    <PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="11.1.0" />
+    <!-- Bumped 11.0.0 → 11.0.1 to resolve NU1109 downgrade error. Verify against NuGet.org before restoring. -->
+    <PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.ServiceDiscovery" Version="11.1.0" />
+    <PackageVersion Include="Microsoft.Extensions.Localization" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
+    <PackageVersion Include="Serilog.AspNetCore" Version="11.0.1" />
+    <PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.1" />
+    <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
+    <!-- Configuration / options -->
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.1" />
+    <!-- S2: Unit.Tests FeatureManagement/Configuration tests use concrete ConfigurationBuilder (eshop verbatim tests); aligned to the 11.0.1 Extensions servicing baseline. -->
+    <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Options" Version="11.0.1" />
+    <!-- Observability -->
+    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
+    <!-- Storage / search / mapping -->
+    <PackageVersion Include="AWSSDK.S3" Version="4.1.100.2" />
+    <!-- Wave B (BB-021 completion): AzureBlob adapter pin, latest stable 12.x verified on NuGet.org at slice time; gated Azurite integration test proves restore + runtime behavior. Justification: map §2b BB-021 completion requires SDK pin justification+gated tests; SeaweedFS/S3 remains dev target. -->
+    <PackageVersion Include="Azure.Storage.Blobs" Version="12.30.2" />
+    <!-- Wave B (BB-021 completion): GCS adapter pin, latest stable verified on NuGet.org at slice time (restore-proven in a scratch project before pinning); gated fake-gcs-server integration test proves runtime behavior. -->
+    <PackageVersion Include="Google.Cloud.Storage.V1" Version="5.1.0" />
+    <!-- Wave C2 (BB-030): OpenXML SDK DOCX/XLSX generation adapter. MIT (Microsoft); latest stable 3.5.1 verified on NuGet.org + scratch restore against net11.0 at slice time. QuestPDF evaluated and rejected/deferred: source-available commercial dual license, not MIT/OSI — see docs/architecture-decisions/0005-pdf-adapter-license.md. No PDF pin ships. -->
+    <PackageVersion Include="DocumentFormat.OpenXml" Version="3.5.1" />
+    <PackageVersion Include="OpenSearch.Client" Version="2.4.0" />
+    <!-- Wave D (BB-040): gRPC client adapter (external service-to-service only). Latest stable verified on NuGet.org at slice time (S1 spike: scratch net11.0 restore+run succeeded; 2.85.0 ships net10.0 libs, nearest-compatible on net11.0). Grpc.Net.Client is the BB-040 direct reference (channels, CallInvoker); Grpc.AspNetCore is referenced ONLY by tests/02_Integration (test server), never by BB-040 production code. -->
+    <PackageVersion Include="Grpc.Net.Client" Version="2.85.0" />
+    <PackageVersion Include="Grpc.AspNetCore" Version="2.85.0" />
+    <!-- Wave D (BB-040): Google.Protobuf pin backs the gRPC stack (marshallers / StringValue messages in the gated integration test) and satisfies central transitive pinning for the Grpc.* dependency graph. Latest stable 3.37.1 (4.0.0 only at rc at spike time); scratch-restored on net11.0 in S1. -->
+    <PackageVersion Include="Google.Protobuf" Version="3.37.1" />
+    <!-- R-Foundations (ADR 0006, BB-004): MessagePack-CSharp backs Serialization.MessagePack. Pin 4.1.2 is the
+         latest stable on NuGet.org at slice time (flat-container listing ends 4.1.2; 4.0.0-rc line superseded),
+         restore-proven against net11.0 by the BB-004.MessagePack project build in-batch; Microsoft-family
+         transitives stay on the 11.0.1 servicing baseline above via central transitive pinning. -->
+    <PackageVersion Include="MessagePack" Version="4.1.2" />
+    <PackageVersion Include="Riok.Mapperly" Version="4.3.1" />
+    <!-- Testing -->
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <!-- S5 MTP cleanup: Microsoft.NET.Test.Sdk + xunit.runner.visualstudio pins removed with their
+         PackageReferences (all 8 test projects run via net11 MTP + global.json test.runner;
+         xunit.v3 MTP targets require OutputType=Exe). Evidence: Unit 727/727 identical. -->
+    <PackageVersion Include="NSubstitute" Version="6.2.0" />
+    <PackageVersion Include="Shouldly" Version="4.3.0" />
+    <PackageVersion Include="Bogus" Version="35.6.5" />
+    <PackageVersion Include="coverlet.collector" Version="10.1.1" />
+    <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
+    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
+    <PackageVersion Include="Testcontainers" Version="4.17.0" />
+    <PackageVersion Include="Testcontainers.PostgreSql" Version="4.17.0" />
+    <PackageVersion Include="Testcontainers.Redis" Version="4.17.0" />
+    <PackageVersion Include="Testcontainers.RabbitMq" Version="4.17.0" />
+    <PackageVersion Include="Respawn" Version="7.0.0" />
+    <PackageVersion Include="xunit.v3.extensibility.core" Version="4.0.4" />
+    <PackageVersion Include="NetArchTest.Rules" Version="1.3.2" />
+    <!-- Performance / benchmarking -->
+    <PackageVersion Include="BenchmarkDotNet" Version="0.14.0" />
+  </ItemGroup>
+</Project>
