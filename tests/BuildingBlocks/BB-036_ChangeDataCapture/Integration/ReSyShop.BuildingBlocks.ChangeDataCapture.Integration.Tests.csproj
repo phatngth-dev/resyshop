@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-036_ChangeDataCapture/ReSyShop.BuildingBlocks.ChangeDataCapture.Abstractions/ReSyShop.BuildingBlocks.ChangeDataCapture.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-036_ChangeDataCapture/ReSyShop.BuildingBlocks.ChangeDataCapture.Debezium/ReSyShop.BuildingBlocks.ChangeDataCapture.Debezium.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-036_ChangeDataCapture/ReSyShop.BuildingBlocks.ChangeDataCapture.PostgreSql/ReSyShop.BuildingBlocks.ChangeDataCapture.PostgreSql.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Harness/ReSyShop.BuildingBlocks.Testing.Harness.csproj" />
+  </ItemGroup>
+</Project>

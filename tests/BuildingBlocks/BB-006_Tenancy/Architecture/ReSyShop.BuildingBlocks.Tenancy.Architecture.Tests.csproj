@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/03_PlatformContext/BB-006_Tenancy/ReSyShop.BuildingBlocks.Tenancy.Abstractions/ReSyShop.BuildingBlocks.Tenancy.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/03_PlatformContext/BB-006_Tenancy/ReSyShop.BuildingBlocks.Tenancy.AspNetCore/ReSyShop.BuildingBlocks.Tenancy.AspNetCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/03_PlatformContext/BB-006_Tenancy/ReSyShop.BuildingBlocks.Tenancy.EntityFrameworkCore/ReSyShop.BuildingBlocks.Tenancy.EntityFrameworkCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/03_PlatformContext/BB-006_Tenancy/ReSyShop.BuildingBlocks.Tenancy.Messaging/ReSyShop.BuildingBlocks.Tenancy.Messaging.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/03_PlatformContext/BB-006_Tenancy/ReSyShop.BuildingBlocks.Tenancy/ReSyShop.BuildingBlocks.Tenancy.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

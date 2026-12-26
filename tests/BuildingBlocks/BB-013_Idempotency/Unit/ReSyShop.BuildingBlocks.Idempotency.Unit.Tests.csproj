@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-013_Idempotency/ReSyShop.BuildingBlocks.Idempotency.Abstractions/ReSyShop.BuildingBlocks.Idempotency.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-013_Idempotency/ReSyShop.BuildingBlocks.Idempotency.AspNetCore/ReSyShop.BuildingBlocks.Idempotency.AspNetCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-013_Idempotency/ReSyShop.BuildingBlocks.Idempotency.EntityFrameworkCore/ReSyShop.BuildingBlocks.Idempotency.EntityFrameworkCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-013_Idempotency/ReSyShop.BuildingBlocks.Idempotency.Redis/ReSyShop.BuildingBlocks.Idempotency.Redis.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-013_Idempotency/ReSyShop.BuildingBlocks.Idempotency/ReSyShop.BuildingBlocks.Idempotency.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

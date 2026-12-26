@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/02_Security/BB-005_Security/ReSyShop.BuildingBlocks.Security.Abstractions/ReSyShop.BuildingBlocks.Security.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/02_Security/BB-005_Security/ReSyShop.BuildingBlocks.Security.AspNetCore/ReSyShop.BuildingBlocks.Security.AspNetCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/02_Security/BB-005_Security/ReSyShop.BuildingBlocks.Security.OpenIdConnect/ReSyShop.BuildingBlocks.Security.OpenIdConnect.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/02_Security/BB-005_Security/ReSyShop.BuildingBlocks.Security/ReSyShop.BuildingBlocks.Security.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

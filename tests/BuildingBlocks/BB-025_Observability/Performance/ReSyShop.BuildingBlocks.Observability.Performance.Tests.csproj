@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-025_Observability/ReSyShop.BuildingBlocks.Observability.AspNetCore/ReSyShop.BuildingBlocks.Observability.AspNetCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-025_Observability/ReSyShop.BuildingBlocks.Observability.OpenTelemetry/ReSyShop.BuildingBlocks.Observability.OpenTelemetry.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-025_Observability/ReSyShop.BuildingBlocks.Observability/ReSyShop.BuildingBlocks.Observability.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

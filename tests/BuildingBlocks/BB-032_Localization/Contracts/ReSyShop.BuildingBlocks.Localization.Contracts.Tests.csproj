@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-032_Localization/ReSyShop.BuildingBlocks.Localization.Abstractions/ReSyShop.BuildingBlocks.Localization.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-032_Localization/ReSyShop.BuildingBlocks.Localization.AspNetCore/ReSyShop.BuildingBlocks.Localization.AspNetCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-032_Localization/ReSyShop.BuildingBlocks.Localization.Resx/ReSyShop.BuildingBlocks.Localization.Resx.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-032_Localization/ReSyShop.BuildingBlocks.Localization/ReSyShop.BuildingBlocks.Localization.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Harness/ReSyShop.BuildingBlocks.Testing.Harness.csproj" />
+  </ItemGroup>
+</Project>

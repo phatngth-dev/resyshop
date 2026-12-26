@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/02_Security/BB-008_Cryptography/ReSyShop.BuildingBlocks.Cryptography.Abstractions/ReSyShop.BuildingBlocks.Cryptography.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/02_Security/BB-008_Cryptography/ReSyShop.BuildingBlocks.Cryptography.AwsKms/ReSyShop.BuildingBlocks.Cryptography.AwsKms.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/02_Security/BB-008_Cryptography/ReSyShop.BuildingBlocks.Cryptography.AzureKeyVault/ReSyShop.BuildingBlocks.Cryptography.AzureKeyVault.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/02_Security/BB-008_Cryptography/ReSyShop.BuildingBlocks.Cryptography.DataProtection/ReSyShop.BuildingBlocks.Cryptography.DataProtection.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/02_Security/BB-008_Cryptography/ReSyShop.BuildingBlocks.Cryptography/ReSyShop.BuildingBlocks.Cryptography.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

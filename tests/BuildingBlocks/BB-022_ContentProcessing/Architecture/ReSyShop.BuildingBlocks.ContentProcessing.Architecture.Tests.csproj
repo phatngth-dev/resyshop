@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-022_ContentProcessing/ReSyShop.BuildingBlocks.ContentProcessing.Abstractions/ReSyShop.BuildingBlocks.ContentProcessing.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-022_ContentProcessing/ReSyShop.BuildingBlocks.ContentProcessing.ClamAv/ReSyShop.BuildingBlocks.ContentProcessing.ClamAv.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-022_ContentProcessing/ReSyShop.BuildingBlocks.ContentProcessing.ImageSharp/ReSyShop.BuildingBlocks.ContentProcessing.ImageSharp.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-022_ContentProcessing/ReSyShop.BuildingBlocks.ContentProcessing.Pdf/ReSyShop.BuildingBlocks.ContentProcessing.Pdf.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-022_ContentProcessing/ReSyShop.BuildingBlocks.ContentProcessing/ReSyShop.BuildingBlocks.ContentProcessing.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-018_Webhooks/ReSyShop.BuildingBlocks.Webhooks.Abstractions/ReSyShop.BuildingBlocks.Webhooks.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-018_Webhooks/ReSyShop.BuildingBlocks.Webhooks.AspNetCore/ReSyShop.BuildingBlocks.Webhooks.AspNetCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-018_Webhooks/ReSyShop.BuildingBlocks.Webhooks/ReSyShop.BuildingBlocks.Webhooks.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Harness/ReSyShop.BuildingBlocks.Testing.Harness.csproj" />
+  </ItemGroup>
+</Project>

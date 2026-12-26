@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-030_DocumentGeneration/ReSyShop.BuildingBlocks.DocumentGeneration.Abstractions/ReSyShop.BuildingBlocks.DocumentGeneration.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-030_DocumentGeneration/ReSyShop.BuildingBlocks.DocumentGeneration.OpenXml/ReSyShop.BuildingBlocks.DocumentGeneration.OpenXml.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-030_DocumentGeneration/ReSyShop.BuildingBlocks.DocumentGeneration.Pdf/ReSyShop.BuildingBlocks.DocumentGeneration.Pdf.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-030_DocumentGeneration/ReSyShop.BuildingBlocks.DocumentGeneration.Playwright/ReSyShop.BuildingBlocks.DocumentGeneration.Playwright.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/06_Processing/BB-030_DocumentGeneration/ReSyShop.BuildingBlocks.DocumentGeneration/ReSyShop.BuildingBlocks.DocumentGeneration.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Harness/ReSyShop.BuildingBlocks.Testing.Harness.csproj" />
+  </ItemGroup>
+</Project>

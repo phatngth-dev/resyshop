@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-019_NotificationDelivery/ReSyShop.BuildingBlocks.NotificationDelivery.Abstractions/ReSyShop.BuildingBlocks.NotificationDelivery.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-019_NotificationDelivery/ReSyShop.BuildingBlocks.NotificationDelivery.Email.Ses/ReSyShop.BuildingBlocks.NotificationDelivery.Email.Ses.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-019_NotificationDelivery/ReSyShop.BuildingBlocks.NotificationDelivery.Email.Smtp/ReSyShop.BuildingBlocks.NotificationDelivery.Email.Smtp.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-019_NotificationDelivery/ReSyShop.BuildingBlocks.NotificationDelivery.Push.Firebase/ReSyShop.BuildingBlocks.NotificationDelivery.Push.Firebase.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-019_NotificationDelivery/ReSyShop.BuildingBlocks.NotificationDelivery.Sms.Twilio/ReSyShop.BuildingBlocks.NotificationDelivery.Sms.Twilio.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-019_NotificationDelivery/ReSyShop.BuildingBlocks.NotificationDelivery/ReSyShop.BuildingBlocks.NotificationDelivery.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

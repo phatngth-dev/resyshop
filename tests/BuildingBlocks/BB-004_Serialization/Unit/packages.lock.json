@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "dependencies": {
+    "net11.0": {
+      "Microsoft.NET.ILLink.Tasks": {
+        "type": "Direct",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "ip8/LkbVXCEuHXMQnySmDfEk0ggxwmpE91sv5gyiDr0V9YHocO2Sy0GqrT6RYunyuIMpIjse5To5t3mom8NtSg=="
+      },
+      "resyshop.buildingblocks.serialization.abstractions": {
+        "type": "Project"
+      },
+      "resyshop.buildingblocks.serialization.json": {
+        "type": "Project",
+        "dependencies": {
+          "ReSyShop.BuildingBlocks.Serialization.Abstractions": "[1.0.0, )"
+        }
+      },
+      "resyshop.buildingblocks.serialization.messagepack": {
+        "type": "Project",
+        "dependencies": {
+          "ReSyShop.BuildingBlocks.Serialization.Abstractions": "[1.0.0, )"
+        }
+      },
+      "resyshop.buildingblocks.serialization.newtonsoft": {
+        "type": "Project",
+        "dependencies": {
+          "ReSyShop.BuildingBlocks.Serialization.Abstractions": "[1.0.0, )"
+        }
+      },
+      "resyshop.buildingblocks.serialization.protobuf": {
+        "type": "Project",
+        "dependencies": {
+          "ReSyShop.BuildingBlocks.Serialization.Abstractions": "[1.0.0, )"
+        }
+      },
+      "resyshop.buildingblocks.testing.foundations": {
+        "type": "Project"
+      }
+    }
+  }
+}

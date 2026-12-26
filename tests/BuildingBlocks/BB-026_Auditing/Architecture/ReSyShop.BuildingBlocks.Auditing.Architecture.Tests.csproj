@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-026_Auditing/ReSyShop.BuildingBlocks.Auditing.Abstractions/ReSyShop.BuildingBlocks.Auditing.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-026_Auditing/ReSyShop.BuildingBlocks.Auditing.EntityFrameworkCore/ReSyShop.BuildingBlocks.Auditing.EntityFrameworkCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-026_Auditing/ReSyShop.BuildingBlocks.Auditing.Messaging/ReSyShop.BuildingBlocks.Auditing.Messaging.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-026_Auditing/ReSyShop.BuildingBlocks.Auditing.Siem/ReSyShop.BuildingBlocks.Auditing.Siem.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-026_Auditing/ReSyShop.BuildingBlocks.Auditing/ReSyShop.BuildingBlocks.Auditing.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

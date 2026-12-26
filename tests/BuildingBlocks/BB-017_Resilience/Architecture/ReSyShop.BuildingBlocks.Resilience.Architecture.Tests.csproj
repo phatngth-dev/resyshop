@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-017_Resilience/ReSyShop.BuildingBlocks.Resilience.Data/ReSyShop.BuildingBlocks.Resilience.Data.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-017_Resilience/ReSyShop.BuildingBlocks.Resilience.Http/ReSyShop.BuildingBlocks.Resilience.Http.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-017_Resilience/ReSyShop.BuildingBlocks.Resilience.Messaging/ReSyShop.BuildingBlocks.Resilience.Messaging.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-017_Resilience/ReSyShop.BuildingBlocks.Resilience/ReSyShop.BuildingBlocks.Resilience.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

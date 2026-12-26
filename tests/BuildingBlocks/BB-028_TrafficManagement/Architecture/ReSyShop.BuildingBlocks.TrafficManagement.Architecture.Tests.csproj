@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-028_TrafficManagement/ReSyShop.BuildingBlocks.TrafficManagement.Abstractions/ReSyShop.BuildingBlocks.TrafficManagement.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-028_TrafficManagement/ReSyShop.BuildingBlocks.TrafficManagement.AspNetCore/ReSyShop.BuildingBlocks.TrafficManagement.AspNetCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/07_Operations/BB-028_TrafficManagement/ReSyShop.BuildingBlocks.TrafficManagement.Redis/ReSyShop.BuildingBlocks.TrafficManagement.Redis.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

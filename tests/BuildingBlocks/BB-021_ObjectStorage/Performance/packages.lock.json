@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "dependencies": {
+    "net11.0": {
+      "Microsoft.NET.ILLink.Tasks": {
+        "type": "Direct",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "ip8/LkbVXCEuHXMQnySmDfEk0ggxwmpE91sv5gyiDr0V9YHocO2Sy0GqrT6RYunyuIMpIjse5To5t3mom8NtSg=="
+      },
+      "resyshop.buildingblocks.objectstorage.abstractions": {
+        "type": "Project"
+      },
+      "resyshop.buildingblocks.objectstorage.azureblob": {
+        "type": "Project",
+        "dependencies": {
+          "ReSyShop.BuildingBlocks.ObjectStorage.Abstractions": "[1.0.0, )"
+        }
+      },
+      "resyshop.buildingblocks.objectstorage.local": {
+        "type": "Project",
+        "dependencies": {
+          "ReSyShop.BuildingBlocks.ObjectStorage.Abstractions": "[1.0.0, )"
+        }
+      },
+      "resyshop.buildingblocks.objectstorage.s3": {
+        "type": "Project",
+        "dependencies": {
+          "ReSyShop.BuildingBlocks.ObjectStorage.Abstractions": "[1.0.0, )"
+        }
+      },
+      "resyshop.buildingblocks.testing.foundations": {
+        "type": "Project"
+      }
+    }
+  }
+}

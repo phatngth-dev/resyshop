@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging.Abstractions/ReSyShop.BuildingBlocks.Messaging.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging.AzureServiceBus/ReSyShop.BuildingBlocks.Messaging.AzureServiceBus.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging.Inbox.EFCore/ReSyShop.BuildingBlocks.Messaging.Inbox.EFCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging.Kafka/ReSyShop.BuildingBlocks.Messaging.Kafka.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging.Outbox.EFCore/ReSyShop.BuildingBlocks.Messaging.Outbox.EFCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging.RabbitMq/ReSyShop.BuildingBlocks.Messaging.RabbitMq.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging.Wolverine.RabbitMq/ReSyShop.BuildingBlocks.Messaging.Wolverine.RabbitMq.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging.Wolverine/ReSyShop.BuildingBlocks.Messaging.Wolverine.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging/ReSyShop.BuildingBlocks.Messaging.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Harness/ReSyShop.BuildingBlocks.Testing.Harness.csproj" />
+  </ItemGroup>
+</Project>

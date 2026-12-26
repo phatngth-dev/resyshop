@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-010_Persistence/ReSyShop.BuildingBlocks.Persistence.Abstractions/ReSyShop.BuildingBlocks.Persistence.Abstractions.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-010_Persistence/ReSyShop.BuildingBlocks.Persistence.Dapper/ReSyShop.BuildingBlocks.Persistence.Dapper.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-010_Persistence/ReSyShop.BuildingBlocks.Persistence.EFCore/ReSyShop.BuildingBlocks.Persistence.EFCore.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-010_Persistence/ReSyShop.BuildingBlocks.Persistence.PostgreSql/ReSyShop.BuildingBlocks.Persistence.PostgreSql.csproj" />
+    <ProjectReference Include="../../../../src/BuildingBlocks/04_Data/BB-010_Persistence/ReSyShop.BuildingBlocks.Persistence.SqlServer/ReSyShop.BuildingBlocks.Persistence.SqlServer.csproj" />
+    <ProjectReference Include="../../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../src/Hosts/Platform.Api/ReSyShop.Host.Api.csproj" />
+    <ProjectReference Include="../../../src/Hosts/Platform.Gateway/ReSyShop.Host.Gateway.csproj" />
+    <ProjectReference Include="../../../src/Hosts/Platform.Worker/ReSyShop.Host.Worker.csproj" />
+    <ProjectReference Include="../../00_Shared/ReSyShop.BuildingBlocks.Testing.Foundations/ReSyShop.BuildingBlocks.Testing.Foundations.csproj" />
+  </ItemGroup>
+</Project>
