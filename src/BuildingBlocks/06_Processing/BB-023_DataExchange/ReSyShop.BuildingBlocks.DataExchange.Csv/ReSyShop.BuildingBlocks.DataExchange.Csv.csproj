@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ReSyShop.BuildingBlocks.DataExchange.Abstractions/ReSyShop.BuildingBlocks.DataExchange.Abstractions.csproj" />
+    <ProjectReference Include="../ReSyShop.BuildingBlocks.DataExchange/ReSyShop.BuildingBlocks.DataExchange.csproj" />
+  </ItemGroup>
+</Project>
