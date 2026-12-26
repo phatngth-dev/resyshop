@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Samples.Contracts/ReSyShop.Modules.Samples.Contracts.csproj" />
+    <ProjectReference Include="../Samples.Domain/ReSyShop.Modules.Samples.Domain.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/01_Foundations/BB-002_ExecutionContext/ReSyShop.BuildingBlocks.ExecutionContext.Abstractions/ReSyShop.BuildingBlocks.ExecutionContext.Abstractions.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/01_Foundations/BB-003_Validation/ReSyShop.BuildingBlocks.Validation.Abstractions/ReSyShop.BuildingBlocks.Validation.Abstractions.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/05_Integration/BB-015_Messaging/ReSyShop.BuildingBlocks.Messaging.Abstractions/ReSyShop.BuildingBlocks.Messaging.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

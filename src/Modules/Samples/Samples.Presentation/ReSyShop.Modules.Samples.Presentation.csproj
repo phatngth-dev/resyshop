@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Samples.Application/ReSyShop.Modules.Samples.Application.csproj" />
+    <ProjectReference Include="../Samples.Contracts/ReSyShop.Modules.Samples.Contracts.csproj" />
+  </ItemGroup>
+</Project>
